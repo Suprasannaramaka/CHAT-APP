@@ -126,10 +126,6 @@ const ProfilePage = () => {
             </div>
         );
     }
-    // Image priority:
-    // 1. Newly selected image
-    // 2. Existing Cloudinary image
-    // 3. Default avatar
     const displayedImage = previewUrl ||authUser.profilePic ||assets.avatar_icon;
     return (
         <div className="min-h-screen flex items-center justify-center px-4">
