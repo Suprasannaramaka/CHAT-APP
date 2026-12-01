@@ -40,7 +40,7 @@ console.log("selectedUser:", selectedUser);
         <div  onClick={() =>{setSelectedUser(user) ; setUnseenMessages(prev =>({
           ...prev , [user._id] : 0 }))}}
          key={index} className={`relative flex items-center gap-2 p-2 pl-4 rounded cursor-pointer max-sm:text-sm ${selectedUser ?._id === user._id && 'bg-[#282142]/50'} `}>
-          <img src={user?.profilePic || assets.avatar_icon} alt=""/>
+          <img src={user?.profilePic || assets.avatar_icon} alt="" className="w-10 h-10 rounded-full"/>
           <div className = 'flex flex-col leading-5 text-white'> 
               <p>{user.fullName}</p>
               {
