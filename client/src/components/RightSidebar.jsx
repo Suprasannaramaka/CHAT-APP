@@ -15,20 +15,20 @@ const RightSidebar = () => {
       <div className='pt-16 flex flex-col items-center gap-2 text-xs font-dark mx-auto'>
         <img src={ selectedUser ?.profilePic || assets.avatar_icon } alt="" 
         className="w-20 aspect-square rounded-full"/>
-        <h1 className="px-10 text-xl font-medium mx-auto text-white flex items-center gap-2">
+        <h1 className="px-10 text-xl font-medium mx-auto text-black flex items-center gap-2">
          {onlineUsers.includes(selectedUser._id) && <p className="w-2 h-2 rounded-full bg-green-500"></p>}
           {selectedUser.fullName}
         </h1>
         <p className="px-10 mx-auto text-white">{selectedUser.bio}</p>
       </div>
       <hr  className="border-[#78434350] my-4"/>
-      <div className="px-5 text-xs text-amber-50">
+      <div className="px-5 text-xs text-black">
         Media
         <div className="mt-2 max-h-50 overflow-y-scroll grid grid-cols-2 gap-4 opacity-80">
 {msgImages.map((url , index) =>(
   <div key={index} onClick={() => window.open(url)}
   className="cursor-pointer rounded">
-    <img src={url} alt="" className="h-full rounded-md" />
+    <img src={url} alt="" className="h-fit w-lg rounded-md" />
   </div>
 ))}
       </div>

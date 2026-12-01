@@ -84,7 +84,7 @@ import { ChatContext } from "../../context/ChatContext.jsx";
                 <img
                     src= {selectedUser.profilePic || assets.avatar_icon}
                     alt="User avatar" className="w-8  rounded-full"/>
-                <p className="flex-1 text-lg text-white flex items-center gap-2">
+                <p className="flex-1 text-lg text-black flex items-center gap-2">
                   {selectedUser.fullName}
                     {onlineUsers.includes(selectedUser._id) && (
                     <span className="w-2 h-2 rounded-full bg-green-500"></span>

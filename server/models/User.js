@@ -4,7 +4,7 @@ const userSchema = new mongoose.Schema({
     email: {type:String , required:true  , unique: true},
     fullName: {type: String , required:true },
     password: {type: String , required:true  , minLength: 6},
-    profilePic: {type: String  , required:false ,  default: ""},
+    profilePic: {type: String  , required:false ,  default: "" , width:100 , height:150 , rounded:true},
     bio: {type:String },
 } , {timestamps: true});
 
