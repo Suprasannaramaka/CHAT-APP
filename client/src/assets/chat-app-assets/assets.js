@@ -2,6 +2,7 @@ import avatar_icon from './avatar_icon.png'
 import help_icon from './help_icon.png'
 import logo_big from './logo_big.svg'
 import logo from './logo.png'
+import gallery from './gallery.png'
 import search_icon from './search_icon.png'
 import send_button from './send_button.svg'
 import menu_icon from './menu_icon.png'
@@ -24,6 +25,7 @@ const assets = {
     menu_icon,
     arrow_icon,
     code,
+    gallery
 }
 
 export default assets;
