@@ -2,7 +2,6 @@ import assets  from "../assets/chat-app-assets/assets.js";
 import { useContext,useEffect,useRef,useState} from "react";
 import { formatMessageTime } from "../lib/utilits.js";
 import { AuthContext } from "../../context/AuthContext.jsx";
-import  {gallery_icon} from "../src/assets/chat-app-assets/gallery.png";
 import toast from "react-hot-toast";
 import { ChatContext } from "../../context/ChatContext.jsx";
 
@@ -99,7 +98,7 @@ import { ChatContext } from "../../context/ChatContext.jsx";
                     src={assets.help_icon} alt="Help" className="max-md:hidden max-w-5"/>
             </div>
             {/* Chat area */}
-            <div className="flex flex-col h-[calc(100%-120px)] bg-mauve-100 overflow-y-auto p-3 pb-6">
+            <div className="flex flex-col h-[calc(100%-120px)] bg-mist-500 overflow-y-auto p-3 pb-6">
                 {messages.map((msg, index) => {
                     const isMyMessage =
                         msg.senderId === authUser?._id;
@@ -182,9 +181,9 @@ import { ChatContext } from "../../context/ChatContext.jsx";
                     />
                     <label htmlFor="image">
                         <img
-                            src={gallery_icon}
+                            src={assets.gallery_icon}
                             alt="Upload"
-                            className="w-5 mr-2 cursor-pointer"
+                            className="w-6  m-2 cursor-pointer"
                         />
                     </label>
                 </div>
