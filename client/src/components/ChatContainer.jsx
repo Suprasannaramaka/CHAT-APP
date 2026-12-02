@@ -2,7 +2,7 @@ import assets  from "../assets/chat-app-assets/assets.js";
 import { useContext,useEffect,useRef,useState} from "react";
 import { formatMessageTime } from "../lib/utilits.js";
 import { AuthContext } from "../../context/AuthContext.jsx";
-import  gallery_icon from "../src/assets/chat-app-assets/gallery.png";
+import  {gallery_icon} from "../src/assets/chat-app-assets/gallery.png";
 import toast from "react-hot-toast";
 import { ChatContext } from "../../context/ChatContext.jsx";
 
