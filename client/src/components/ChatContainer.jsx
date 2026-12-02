@@ -119,7 +119,7 @@ import { ChatContext } from "../../context/ChatContext.jsx";
                                 />
                             ) : (
                                 <p
-                                    className={`p-2 max-w-62.5 md:text-sm font-light rounded-lg mb-8 wrap-break-words bg-violet-500 text-black ${
+                                    className={`p-2 max-w-62.5 md:text-sm font-light rounded-lg mb-8 wrap-break-words bg-violet-500 text-white ${
                                         isMyMessage
                                             ? "rounded-br-none"
                                             : "rounded-bl-none"
