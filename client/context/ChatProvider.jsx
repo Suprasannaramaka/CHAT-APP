@@ -2,7 +2,6 @@
 import { useState, useContext, useEffect, useCallback } from "react";
 import { AuthContext } from "./AuthContext";
 import { ChatContext } from "./ChatContext";
-import { gallery } from "../src/assets/chat-app-assets/assets.js";
 import { api }  from  "../src/services/api.js";
 
  const ChatProvider = ({ children }) => {
