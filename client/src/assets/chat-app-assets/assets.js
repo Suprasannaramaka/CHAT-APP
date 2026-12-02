@@ -3,10 +3,6 @@ import gallery_icon from './gallery_icon.svg'
 import help_icon from './help_icon.png'
 import logo_big from './logo_big.svg'
 import logo from './logo.png'
-import profile_radha from './profile_alison.png'
-import profile_abhi from './profile_enrique.png'
-import profile_yash from './profile_marco.png'
-import profile_venky from './profile_martin.png'
 import search_icon from './search_icon.png'
 import send_button from './send_button.svg'
 import menu_icon from './menu_icon.png'
@@ -30,7 +26,6 @@ const assets = {
     menu_icon,
     arrow_icon,
     code,
-    profile_radha
 }
 
 export default assets;
@@ -42,35 +37,35 @@ export const userDummyData = [
         "_id": "680f50aaf10f3cd28382ecf2",
         "email": "radha@2004",
         "fullName": "Radha Sharma",
-        "profilePic": profile_radha,
+        "profilePic": "",
         "bio": "Hi Everyone, I am Using QuickChat",
     },
     {
         "_id": "680f50e4f10f3cd28382ecf9",
         "email": "venky@2002",
         "fullName": "Venkatesh Sharma",
-        "profilePic": profile_venky,
+        "profilePic": "",
         "bio": "Hi Everyone, I am Using QuickChat",
     },
     {
         "_id": "680f510af10f3cd28382ed01",
         "email": "vittal@2000",
         "fullName": "Vittal Sharma",
-        "profilePic": profile_venky,
+        "profilePic": "",
         "bio": "Hi Everyone, I am Using QuickChat",
     },
     {
         "_id": "680f5137f10f3cd28382ed10",
         "email": "abhi@2008",
         "fullName": "Ahinav Sharma",
-        "profilePic": profile_abhi,
+        "profilePic": "",
         "bio": "Hi Everyone, I am Using QuickChat",
     },
     {
         "_id": "680f516cf10f3cd28382ed11",
         "email": "yashu@2006",
         "fullName": "Yashwanth",
-        "profilePic": profile_yash,
+        "profilePic": "",
         "bio": "Hi Everyone, I am Using QuickChat",
     }
 ]
